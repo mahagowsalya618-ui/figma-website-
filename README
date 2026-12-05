@@ -1,0 +1,29 @@
+FocusFlow – Glassmorphism Productivity Dashboard
+
+About the Project:
+FocusFlow is a modern productivity dashboard UI designed using Figma. It combines task management, focus sessions, and music playback in a visually appealing glassmorphism interface.
+
+ Features:
+- **To-Do List:** Organize and manage daily tasks.
+- **Pomodoro Timer:** Focus, Break, and Long Break modes.
+- **Music Player:** A dedicated music playback interface.
+- **Date & Time:** Displays the current date and time.
+- **Glassmorphism UI:** Transparent cards, blur effects, and elegant gradients.
+
+## Design Tools
+- Figma
+
+## Design Style
+- Glassmorphism
+- Dark aesthetic
+- Orange and golden colour palette
+- Transparent UI components
+
+## Project Preview
+![FocusFlow Dashboard](Screenshots/Dashboard.png)
+
+## Purpose
+This project was created to explore modern UI/UX design principles and develop a visually engaging productivity dashboard.
+
+## Author
+Designed by: Your Name
